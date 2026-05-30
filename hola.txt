@@ -1,0 +1,2 @@
+Ini adalah file rahasia untuk UTS Kriptografi.
+File ini akan dienkripsi menggunakan algoritma AES.
